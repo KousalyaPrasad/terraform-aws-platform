@@ -1,0 +1,13 @@
+# environments/prod/terraform.tfvars.example
+# Copy to terraform.tfvars — never commit the real file.
+
+project               = "myapp"
+aws_region            = "us-east-1"
+bastion_key_name      = "prod-keypair"
+bastion_allowed_cidrs = ["YOUR_OFFICE_IP/32", "YOUR_VPN_IP/32"]
+certificate_arn       = "arn:aws:acm:us-east-1:123456789012:certificate/..."
+db_name               = "appdb"
+db_username           = "appuser"
+db_password           = "USE_SECRETS_MANAGER"
+alert_email           = "oncall@example.com"
+secret_arns           = ["arn:aws:secretsmanager:us-east-1:123456789012:secret:myapp/prod/db-*"]

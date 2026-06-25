@@ -1,0 +1,12 @@
+# environments/dev/terraform.tfvars.example
+# Copy to terraform.tfvars and fill in your values.
+# Never commit terraform.tfvars to source control.
+
+project               = "myapp"
+aws_region            = "us-east-1"
+bastion_key_name      = "my-keypair"
+bastion_allowed_cidrs = ["YOUR_IP/32"]
+db_name               = "appdb"
+db_username           = "appuser"
+db_password           = "CHANGE_ME"   # use Secrets Manager in prod
+alert_email           = "team@example.com"
